@@ -40,8 +40,8 @@
 ```json
 {
   "requests": [
-    {...},
-    {...},
+    {<request data...>},
+    {<request data...>},
   ]
 }
 ```

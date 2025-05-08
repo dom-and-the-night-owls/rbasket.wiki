@@ -45,3 +45,11 @@
   ]
 }
 ```
+* 404 Not Found - No such basket
+
+### Delete all requests in basket
+`DELETE /api/baskets/{name}/requests`
+
+#### Responses
+* 204 No Content - Basket has been cleared.
+* 404 Not Found - No such basket.

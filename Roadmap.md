@@ -1,6 +1,11 @@
-### 05/9 Friday
-- API interface rough draft
+### 05/08 Thursday
 - teams decided
+- API interface rough draft
+
+### 05/9 Friday
+- API interface working draft
+- server running (sending mock data for front-end to display)
+- Front end design plan
 
 ### 05/11 Sunday
 - Basic front end page

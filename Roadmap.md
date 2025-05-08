@@ -6,3 +6,6 @@
 ### 05/15 Thursday
 - Front-end polish
 - Additional reach features
+
+### 05/16 Friday
+- Deadline

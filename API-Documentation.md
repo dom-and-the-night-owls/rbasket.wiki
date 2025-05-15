@@ -10,7 +10,7 @@
 
 ```json
 {
-  "baskets": [
+  "basketNames": [
     "basket22",
     "mybasket",
     "test123"
@@ -69,7 +69,7 @@
 * 200 Ok
 ```json
 { 
-  "baskets": ["basketname1", "basketname3"]
+  "basketNames": ["basketname1", "basketname3"]
 }
 ```
 

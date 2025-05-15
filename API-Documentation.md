@@ -58,7 +58,7 @@
   "token": "tokenvalue"
 }
 ```
-* 400 Bad request - Missing basket name (Need to update the backend to the right status code)
+* 400 Bad request - Missing basket name
 
 ## Requests
 
@@ -77,11 +77,11 @@
 }
 ```
 
-* 422 Unprocessable Content - Basket does not exist (This is wrong in our backend it should be 404)
+* 404 Not found - Basket does not exist 
 
 ### Delete all requests in basket
 `DELETE /api/baskets/{name}/requests`
 
 #### Responses
-* 204 No Content - Basket has been cleared (Need to update the backend to send the message)
+* 204 No Content - Basket has been cleared
 * 404 Not Found - Basket does not exist

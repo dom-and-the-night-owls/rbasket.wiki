@@ -59,6 +59,7 @@
 }
 ```
 * 400 Bad request - Missing basket name
+* 404 Not Found - Basket does not exist
 
 ## Requests
 

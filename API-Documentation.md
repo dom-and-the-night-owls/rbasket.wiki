@@ -61,6 +61,20 @@
 * 400 Bad request - Missing basket name
 * 404 Not Found - Basket does not exist
 
+### Validate baskets
+`GET /api/baskets/validate?basketNames=basketname1%2Cbasketname2%2Cbasketname3`
+
+#### Responses
+
+* 200 Ok
+```json
+{ 
+  "baskets": ["basketname1", "basketname3"]
+}
+```
+
+* 400 - Bad request - Missing basket names
+
 ## Requests
 
 ### Get Requests from a Basket

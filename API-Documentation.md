@@ -48,7 +48,7 @@
 }
 ```
 
-### Generate random basket name
+### Generate token for a basket
 `GET /api/baskets/generate_token?name=basketname`
 
 #### Responses

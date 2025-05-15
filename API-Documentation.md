@@ -37,7 +37,7 @@
 * 204 No Content - Basket is deleted
 * 404 Not Found - Basket does not exist
 
-### Generate random basket name (I feel this should be within the baskets path)
+### Generate random basket name
 `GET /api/baskets/generate_name`
 
 #### Responses

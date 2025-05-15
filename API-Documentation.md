@@ -72,8 +72,8 @@
 ```json
 {
   "requests": [
-    {<request data...>},
-    {<request data...>},
+    "{<request data...>}",
+    "{<request data...>}",
   ]
 }
 ```
